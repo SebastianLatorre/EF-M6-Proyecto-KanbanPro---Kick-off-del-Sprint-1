@@ -1,0 +1,34 @@
+<div class="dashboard-header">
+    <h1>{{project.title}}</h1>
+    <p>Gestión de tareas en tiempo real</p>
+</div>
+
+<div class="kanban-board">
+    {{#each project.lists}}
+    <div class="kanban-list" id="list-{{this.id}}">
+        <div class="list-header">
+            <h3>{{this.title}}</h3>
+            <span class="badge">{{this.cards.length}}</span>
+        </div>
+        
+        <div class="cards-container">
+            {{#each this.cards}}
+            <div class="kanban-card">
+                <p>{{this.title}}</p>
+                <span class="card-id">#{{this.id}}</span>
+            </div>
+            {{/each}}
+        </div>
+
+        <div class="add-card-container">
+            <form action="/nueva-tarjeta" method="POST" class="add-card-form">
+                <input type="hidden" name="listId" value="{{this.id}}">
+                <input type="text" name="title" placeholder="+ Nueva tarea..." required>
+                <button type="submit" class="btn-icon">
+                    <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/></svg>
+                </button>
+            </form>
+        </div>
+    </div>
+    {{/each}}
+</div>

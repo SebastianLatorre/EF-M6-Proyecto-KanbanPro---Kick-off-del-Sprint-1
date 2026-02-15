@@ -1,0 +1,61 @@
+{
+  "project": "KanbanPro",
+  "boards": [
+    {
+      "id": 1,
+      "title": "Proyecto Integrador",
+      "lists": [
+        {
+          "id": "todo",
+          "title": "To Do",
+          "cards": [
+            {
+              "id": 1,
+              "title": "Diseñar Layout HBS"
+            },
+            {
+              "id": 2,
+              "title": "Configurar Servidor Express"
+            },
+            {
+              "id": 1771169608941,
+              "title": "aasdasd"
+            },
+            {
+              "id": 1771169612359,
+              "title": "asd"
+            }
+          ]
+        },
+        {
+          "id": "doing",
+          "title": "In Progress",
+          "cards": [
+            {
+              "id": 3,
+              "title": "Integración con File System"
+            },
+            {
+              "id": 1771169614658,
+              "title": "asd"
+            }
+          ]
+        },
+        {
+          "id": "done",
+          "title": "Done",
+          "cards": [
+            {
+              "id": 4,
+              "title": "Inicializar Proyecto"
+            },
+            {
+              "id": 1771169616665,
+              "title": "asd"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
